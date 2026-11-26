@@ -1,0 +1,37 @@
+[
+  {
+    "namespace": "zenMcp",
+    "description": "Privileged access to Zen window, tab, Space, and tab-group state.",
+    "functions": [
+      {
+        "name": "getConnection",
+        "type": "function",
+        "async": true,
+        "description": "Read the authenticated loopback endpoint for the current user.",
+        "parameters": []
+      },
+      {
+        "name": "snapshot",
+        "type": "function",
+        "async": true,
+        "description": "Read a fresh normalized snapshot of all supported normal browser windows.",
+        "parameters": []
+      },
+      {
+        "name": "mutate",
+        "type": "function",
+        "async": true,
+        "description": "Execute one prevalidated browser mutation.",
+        "parameters": [
+          {
+            "name": "operation",
+            "type": "object",
+            "additionalProperties": {
+              "type": "any"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

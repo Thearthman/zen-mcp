@@ -1,0 +1,25 @@
+{
+  "manifest_version": 2,
+  "name": "Zen MCP Bridge",
+  "version": "0.1.0",
+  "description": "Privileged local bridge used by the zen-mcp stdio server",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "zen-mcp-bridge@local",
+      "strict_min_version": "140.0"
+    }
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "experiment_apis": {
+    "zenMcp": {
+      "schema": "schema.json",
+      "parent": {
+        "scopes": ["addon_parent"],
+        "script": "api.js",
+        "paths": [["zenMcp"]]
+      }
+    }
+  }
+}
